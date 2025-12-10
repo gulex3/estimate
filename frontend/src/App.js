@@ -28,6 +28,9 @@ function App() {
     <div className="App">
       <header className="App-header">
         <h1>연간 전망</h1>
+        <button onClick={() => window.open('https://notebooklm.google.com/notebook/01b9717d-2bc2-406c-a5b1-33bada9c2931', '_blank')}>
+          챗봇
+        </button>
       </header>
       <main>
         {prediction && (
